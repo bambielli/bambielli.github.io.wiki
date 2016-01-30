@@ -1,4 +1,4 @@
-This is the Definition of Done for a new blog post:
+This is the Definition of Done for a new blog post. This checklist will be used in pull requests that merge Posts in to master, to ensure the post doesn't have any mistakes.
 
 **"Post" Definition of Done:**
 - [ ] Proofread post for spelling and grammatical issues.
