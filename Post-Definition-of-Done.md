@@ -1,6 +1,6 @@
 This is the Definition of Done for a new blog post:
 
-"Post" Definition of Done:
+**"Post" Definition of Done:**
 - [ ] Proofread post for spelling and grammatical issues.
 - [ ] Click all links to make sure they link to the intended pages.
 - [ ] Review formatting to ensure the post is easy to read. 
