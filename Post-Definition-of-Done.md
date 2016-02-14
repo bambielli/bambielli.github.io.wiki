@@ -6,3 +6,4 @@ This is the Definition of Done for a new blog post. This checklist will be used 
 - [ ] Review formatting to ensure the post is easy to read. 
 - [ ] Confirm new post template matches the Jekyll naming conventions YYYY-MM-DD-Post-Name.markdown
 - [ ] Confirm header is updated.
+- [ ] Make sure all links are target="_blank"-ified (this should eventually become javascript).
